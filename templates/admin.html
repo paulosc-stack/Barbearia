@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Administração</title>
+
+<style>
+body{
+    background:#111;
+    color:white;
+    font-family:Arial;
+    padding:40px;
+}
+
+h1{
+    color:gold;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+}
+
+button{
+    background:gold;
+    border:none;
+    padding:12px 20px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+label{
+    color:gold;
+}
+
+/* Estilo para as caixas de upload */
+.upload-box {
+    width:120px;
+    height:120px;
+    border:2px dashed gold;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    font-size:50px;
+    color:gold;
+    cursor:pointer;
+    margin:10px;
+    border-radius:15px;
+}
+
+</style>
+
+</head>
+<body>
+
+<h1>Painel Administrativo</h1>
+
+<form method="POST">
+
+<label>Nome da Barbearia</label>
+<input type="text" name="nome" value="{{ dados.nome }}">
+
+<label>Frase Principal</label>
+<input type="text" name="frase" value="{{ dados.frase }}">
+
+<label>Horário Segunda</label>
+<input type="text" name="segunda_feira" value="{{ dados.segunda_feira }}">
+
+<label>Horário Terça a Sexta</label>
+<input type="text" name="terça_a_sexta" value="{{ dados.terça_a_sexta }}">
+
+<label>Horário Sábado</label>
+<input type="text" name="sábado" value="{{ dados.sábado }}">
+
+<label>Horário Domingo</label>
+<input type="text" name="domingo" value="{{ dados.domingo }}">
+
+<label>Endereço</label>
+<input type="text" name="endereco" value="{{ dados.endereco }}">
+
+<h2>Imagens do Site</h2>
+
+<label class="upload-box">
+    +
+    <input type="file" name="img1" hidden>
+</label>
+
+<label class="upload-box">
+    +
+    <input type="file" name="img2" hidden>
+</label>
+
+<label class="upload-box">
+    +
+    <input type="file" name="img3" hidden>
+</label>
+
+<br><br>
+<button type="submit">Salvar Alterações</button>
+
+</form>
+
+</body>
+</html>

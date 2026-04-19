@@ -1,0 +1,190 @@
+/* Fundo geral */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0b0b0b;
+    color: white;
+    text-align: center;
+}
+
+/* Cabeçalho */
+header {
+    background: radial-gradient(circle, #111, #000);
+    padding: 30px;
+    border-bottom: 2px solid gold;
+}
+
+/* Título principal */
+h1 {
+    color: gold;
+    font-size: 42px;
+    margin-bottom: 10px;
+    font-family: 'Cinzel', serif;
+    letter-spacing: 3px; 
+}
+.logo {
+    font-family: 'Cinzel', serif;
+    font-size: 48px;
+    color: gold;
+    letter-spacing: 6px;
+    margin: 10px 0 0 0;
+    text-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+}
+.logo:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+.sublogo {
+    font-family: 'Cinzel', serif;
+    font-size: 16px;
+    color: #ccc;
+    letter-spacing: 10px;
+    margin-top: -5px;
+    margin-bottom: 10px;
+}
+/* Linhas decorativas */
+.linha {
+    width: 120px;
+    height: 2px;
+    background: linear-gradient(to right, transparent, gold, transparent);
+    margin: 10px auto;
+}
+/* Subtítulo */
+header p {
+    font-size: 18px;
+    color: #ccc;
+}
+
+/* Títulos das seções */
+h2 {
+    color: gold;
+    margin-bottom: 15px;
+    font-size: 26px;
+}
+
+/* Lista */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+/* Efeito hover (interação) */
+li:hover {
+    color: gold;
+    cursor: pointer;
+}
+
+/*botão do whatsapp*/
+.whatsapp-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25D366;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    transition: 0.3s;
+    font-size: 16px;
+    letter-spacing: 1px;
+    scroll-behavior: smooth;
+}
+
+.whatsapp-btn:hover {
+    background-color: #1ebe5d;
+    transform: scale(1.1);
+}
+.whatsapp-btn:active {
+    transform: scale(0.95);
+}
+
+/* Fotos */
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.galeria img {
+    width: 200px;
+    border-radius: 10px;
+    border: 2px solid gold;
+    transition: 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 15px gold;
+}
+
+/*Efeito javascript para as seções*/
+section {
+    padding: 30px;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.6s ease;
+    max-width: 900px;
+    margin: 0 auto 30px auto;
+}
+
+section.ativo {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    left: -280px;/* Esconde o menu inicialmente */
+    width: 200px;
+    height: 100%;
+    background-color: #111;
+    padding: 70px 20px 20px 20px;
+    z-index: 1000;
+    transition:left 0.3s ease; /*transição suave para o menu*/
+    border-right: 2px solid gold;
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+/* Menu aberto */
+nav.ativo {
+    left: 0; /* Menu visível quando ativo */
+}
+
+nav a {
+    display: block;
+    color: gold;
+    margin: 18px 0;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: left;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+/* Ícone do menu */
+.menu-icon {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    font-size: 30px;
+    color: gold;
+    cursor: pointer;
+    z-index: 1001;
+}
+
+nav a:hover {
+    color: white;
+}
+
